@@ -1,0 +1,9 @@
+__pycache__/
+*.sqlite3
+*.xlsx
+browser.json
+build/
+dist/
+.venv/
+tempsqlite/
+*.spec
